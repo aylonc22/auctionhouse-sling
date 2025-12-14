@@ -13,15 +13,18 @@ The backend is the **single source of truth** for timing, validation, and concur
 
 # Quick Start
 
-## ⚡ Docker Setup
+## Docker Setup
+```
 docker-compose up --build
+```
 
 Stop:
+```
 docker-compose down
-
+```
 ---
 
-## 🖥️ Manual Setup
+##  Manual Setup
 
 ### Backend
 ```
@@ -30,13 +33,13 @@ npm install
 npm run dev
 ```
 **backend/.env.example** (optional)
-
+```
 PORT=3000
 
 ORIGIN=http://localhost:5173
 
 MONGO_URI=mongodb://localhost:27017/auction
-
+```
 ### Frontend
 ```
 cd frontend
@@ -44,9 +47,9 @@ npm install
 npm run dev
 ```
 **frontend/.env.example** (optional)
-
+```
 VITE_API_BASE_URL=http://localhost:3000
-
+```
 MongoDB must be running locally at `mongodb://localhost:27017`.
 
 ---
