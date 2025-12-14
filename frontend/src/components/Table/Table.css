@@ -1,0 +1,25 @@
+.tableContainer{
+    height: 70vh;
+    width: 100%;
+    overflow-y: auto;
+}
+.tableContainer table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;    
+}
+
+.tableContainer th,tableContainer td {
+    padding: 6px 8px;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+}
+
+.tableContainer th {
+    font-weight: 600;
+    background: #f7f7f7;
+}
+
+.tableContainer tbody tr:hover {
+    background: #f2f2f2;
+}

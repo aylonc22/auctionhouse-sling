@@ -1,0 +1,32 @@
+.homePage {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2rem;
+    font-family: sans-serif;
+}
+
+.homePage h1 {
+    margin-bottom: 0.5rem;
+}
+
+.homePage p {
+    font-size: 1rem;
+    color: #333;
+}
+
+.homePage button{
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+    background: #007bff;
+    color: white;
+    cursor: pointer;
+    margin-bottom: 0.3rem;
+}
+
+.homePage button:hover {
+    background: #0069d9;
+}
+

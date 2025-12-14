@@ -1,0 +1,37 @@
+version: "3.9"
+
+services:
+  mongo:
+    image: mongo:latest
+    container_name: mongo
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo_data:/data/db
+
+  backend:
+    build: ./backend
+    container_name: backend
+    environment:
+      PORT: 3000
+      ORIGIN: http://localhost:5173
+      MONGO_URI: mongodb://mongo:27017/auction
+      TZ: Asia/Jerusalem
+    ports:
+      - "3000:3000"
+    depends_on:
+      - mongo    
+
+  frontend:
+    build: ./frontend
+    container_name: frontend
+    environment:
+      VITE_API_BASE_URL: http://localhost:3000
+      VITE_PORT: 5173
+    ports:
+      - "5173:5173"
+    depends_on:
+      - backend
+
+volumes:
+  mongo_data:

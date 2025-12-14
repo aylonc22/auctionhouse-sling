@@ -1,0 +1,75 @@
+.auctionPage {
+    display: flex;
+    flex-direction: column;
+    max-width: 800px;
+    margin: 200px auto;
+    padding: 30px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background: #fff;
+}
+
+.bottom{
+    display: flex;
+    justify-content: space-around;
+}
+
+.userStatus{
+    display:flex;
+    flex-direction: column;
+}
+
+.userStatusList{
+    height: 200px;
+    overflow-y: auto;
+    padding-right: 8px;
+}
+
+.userStatusItem{
+    display: felx;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 4px;
+}
+
+.statusCircle {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    margin: 8px;
+    display: inline-block;
+}
+
+.statusCircle.online {
+    background-color: green;
+}
+
+.statusCircle.offline {
+    background-color: red;
+}
+
+.auctionPage h2 {
+    margin: 0 0 20px;
+    font-size: 28px;
+    text-align: center;
+}
+
+.auctionPage div {
+    margin: 12px 0;
+    font-size: 17px;          
+}
+
+.auctionPage strong {
+    display: inline-block;
+    width: 160px;               
+    font-weight: 600;
+}
+
+.auctionPage button {
+    margin-left: 1rem;   
+    padding: 0.5rem;      
+}
+
+.auctionPage button:hover {
+    cursor: pointer; 
+}

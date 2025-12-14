@@ -1,0 +1,56 @@
+.createAuction {
+    padding: 16px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    width: 100%;
+    width: 400px;
+    background: #fafafa;
+}
+
+
+.createAuction .close {
+    background-color: red;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 20px;
+    height: 20px;   
+    display: flex;
+    cursor: pointer;
+    border-radius: 50%;
+}
+
+.createAuction .close:hover {
+    background-color: rgb(221, 1, 1);
+}
+
+.createAuction h3 {
+    margin-bottom: 12px;
+    font-size: 18px;
+}
+
+.createAuction form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.createAuction input,
+.createAuction select,
+.createAuction button {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.createAuction button {
+    background: #007bff;
+    color: white;
+    cursor: pointer;
+}
+
+.createAuction button:hover {
+    background: #0069d9;
+}
